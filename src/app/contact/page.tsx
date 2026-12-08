@@ -35,4 +35,15 @@ export default function Contact() {
           {/* Map Embed */}
           <div className="bg-gray-100 rounded-3xl overflow-hidden h-64 border border-gray-200">
              <iframe 
-                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15202.30091994554!2d78.4536982!3d17.5286404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15202.30091994554!2d78.4536982!3d17.5286404!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcb91f2a5e5f4e5%3A0x6b6b6b6b6b6b6b6b!2sGajularamaram%2C%20Hyderabad%2C%20Telangana!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin" 
+                width="100%" height="100%" style={{ border: 0 }} allowFullScreen loading="lazy"
+             ></iframe>
+          </div>
+        </div>
+
+        {/* Enquiry Form */}
+        <EnquiryForm />
+      </div>
+    </div>
+  );
+}
